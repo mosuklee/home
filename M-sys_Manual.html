@@ -333,8 +333,6 @@ The copyright of this program and logo belongs to mosuklee@gmail.com.
       </ul>
     </li>
     <li><a href="#s4">4. Case Study</a></li>
-    <li><a href="#s5">5. H-Curve</a></li>
-    <li><a href="#s6">6. H-Curve</a></li>
     <li><a href="#sref">부록 1. 주요 단위 및 변환</a></li>
     <li><a href="#sref2">부록 2. 적용 가능 물성표</a></li>
   </ul>
@@ -392,17 +390,15 @@ The copyright of this program and logo belongs to mosuklee@gmail.com.
 
 <!-- ===================== 2. 사용방법 ===================== -->
 <h2 id="s2">2.0 사용방법</h2>
-<p>본 프로그램을 처음 실행시키면 빈 Flowsheet가 나타나고 상단에 File, Edit, Case Study, Tools, Print, HELP 메뉴가 구성되어 있습니다.</p>
+<p>본 프로그램을 처음 실행시키면 빈 Flowsheet가 나타나고 상단에 File, Print, Case Study, HELP 메뉴가 구성되어 있습니다.</p>
 
 <h3 id="s21">2.1 Menu</h3>
 <h4>1) File</h4>
 <p>File 메뉴에는 New, Open, Open Sample, Save, Save-AS, Open Recent, Exit의 7가지 서브메뉴가 Pull and Down 형식으로 되어 있습니다.
 이 메뉴는 일반 프로그램과 똑같이 새로 시작, 기존 파일열기, 샘플 파일 열기, 저장하기, 다른이름으로 저장하기, 최근 파일 열기, 프로그램 빠져나가기로 구성되어 있습니다.</p>
 프로그램 시작시나 파일 오픈시에는 이전디렉토리를 기억하고 있으므로, 이전에 열었던 디렉토리에서 바로 파일을 선택하여 열 수 있습니다. <br>
-<ul>
-  <li>Open Sample : 샘플 파일 열기 메뉴를 선택하면 별도의 창이 열리며, 제작자가 제공하는 샘플 파일을 선택하여 열 수 있습니다. </li>
-  <li>Open Recent : 최근 파일 열기 메뉴를 선택하면 별도의 창이 열리며, 최근에 사용한 5개의 파일중 하나를 선택하여 열 수 있습니다. </li>
-</ul>
+Open Sample : 샘플 파일 열기 메뉴를 선택하면 별도의 창이 열리며, 제작자가 제공하는 샘플 파일을 선택하여 열 수 있습니다. <br>
+Open Recent : 최근 파일 열기 메뉴를 선택하면 별도의 창이 열리며, 최근에 사용한 5개의 파일중 하나를 선택하여 열 수 있습니다. <br>
 
 <h4>2) Edit</h4>
 <p>Edit 메뉴에는 Undo, Redo, Delete, Copy, Paste 총 선택의 5가지 서브메뉴가 Pull and Down 형식으로 되어 있습니다. <br>
@@ -421,25 +417,14 @@ Edit의 서브메뉴는 각각 다음과 같은 기능을 가지고 있으며, �
    총 20개의 Case를 설정할 수 있으며, 입력값을 입력하는 Input Override 리스트와 각각의 오브젝트 계산결과를 볼 수 있는 Result 리스트로 구성되어 있습니다.
 </p>
 
-<h4>4) Tools</h4>
-<p>Tools 메뉴에는 H-Curve 추출 (Property table)..., Powergen Vendor Data, Auto Fluid_ID 목록,  Compounds Finder (thermodynamics DB)등 다양한 도구들이 포함되어 있으며, 사용자가 Simulation을 보다 효율적으로 수행할 수 있도록 지원합니다. </p>
-<ul>
-  <li>Hcurve 추출 (Property table)... : 지정 오브젝트의 물성 데이터를 기반으로 열교환기 설계용 H-Curve를 추출하기 위한 도구입니다. </li>
-  <li>Powergen Vendor Data : 발전기기(가스터빈 또는 가스엔진등)의 정격 특성 또는 외기온도별 회귀식을 Powergen 오브젝트와 Case Study에 각각 데이터를 전송하여 사용자가 DB에 저장된 발전기 자료를 사용할 수 있도록 하기 위한 기능 입니다.. </li>
-  <li>Auto Fluid_ID 목록 : 열역학 방정식을 Auto로 설정하였을 경우 사용가능한 물질을 확인하기 위한 메뉴입니다. 표의 형태로 정리되어 있습니다.</li>
-  <li>Compounds Finder (thermodynamics DB) : 열역학 방정식을 Auto 이외로 설정할 경우 DB에 저장된 물질을 읽어와 계산하는데 이때 DB에 저장된 몰질을 검색하기 위한 메뉴입니다. 총 1400종 이상의 물질의 사용 및 검색이 가능합니다.</li>
-</ul>  
-
-<h4>5) Print</h4>
+<h4>4) Print</h4>
 <p>Print 메뉴에는 Report와 Flowsheet 서브메뉴가 있으며, Report 메뉴는 계산된 계산결과 및 Properties 등을 레포트 형태로 pdf파일로 저장하기 위한 메뉴이며, Flowsheet 메뉴는 Flowsheet의 그림을 캡쳐하여 pdf파일로 저장하기 위한 메뉴입니다.</p>
 
-<h4>6) HELP</h4>
+<h4>5) HELP</h4>
 <p>Help 메뉴에는 Manual, Cheat Sheet, Download의 3가지 서브메뉴가 있으며, 메뉴를 선택하면 별도의 링크된 Web 페이지 창이 열리며 프로그램사용에 대한 도움말을 볼 수 있습니다. <br>
-<ul>
-  <li>Manual : 프로그램 사용에 대한 자세한 설명이 담긴 매뉴얼 페이지로 연결됩니다. </li>
-  <li>Cheat Sheet : 프로그램 사용에 대한 간단한 설명이 담긴 치트 시트 페이지로 연결됩니다. </li>
-  <li>Download : 프로그램 설치 파일을 다운로드할 수 있는 페이지로 연결됩니다. </li>
-</ul>
+   Manual : 프로그램 사용에 대한 자세한 설명이 담긴 매뉴얼 페이지로 연결됩니다. <br>
+   Cheat Sheet : 프로그램 사용에 대한 간단한 설명이 담긴 치트 시트 페이지로 연결됩니다. <br>
+   Download : 프로그램 설치 파일을 다운로드할 수 있는 페이지로 연결됩니다.
 </p>
 
 <h3 id="s22">2.2 입력 및 출력</h3>
@@ -562,7 +547,7 @@ Edit의 서브메뉴는 각각 다음과 같은 기능을 가지고 있으며, �
     <div class="cap-title">Object Input</div>
     <div class="cap-row"><div class="cap-name">Press(kg/cm2)</div><div class="cap-colon">:</div><div class="cap-box">5.0</div></div>
     <div class="cap-row"><div class="cap-name">Temp(℃)</div><div class="cap-colon">:</div><div class="cap-box">10.0</div></div>
-    <div class="cap-row"><div class="cap-name">Dryness(-)</div><div class="cap-colon">:</div><div class="cap-box blank">&nbsp;</div></div>
+    <div class="cap-row"><div class="cap-name">Vapor Fraction(-)</div><div class="cap-colon">:</div><div class="cap-box blank">&nbsp;</div></div>
     <div class="cap-row"><div class="cap-name">Flow rate(kg/h)</div><div class="cap-colon">:</div><div class="cap-box">100.0</div></div>
     <div class="cap-row"><div class="cap-name">fluid_id</div><div class="cap-colon">:</div><div class="cap-box">water</div></div>
     <div class="cap-row"><div class="cap-name">Thermodynamics</div><div class="cap-colon">:</div><div class="cap-box">Auto (자동/권장)</div></div>
@@ -572,8 +557,8 @@ Edit의 서브메뉴는 각각 다음과 같은 기능을 가지고 있으며, �
   <tr><th>필드명</th><th>단위</th><th>설명</th></tr>
   <tr><td>Press</td><td>kg/cm²</td><td>Stream의 절대압력 입력 (1.0332 kg/cm² = 대기압)</td></tr>
   <tr><td>Temp</td><td>℃</td><td>Stream의 섭씨온도 입력 (압력과 조합하여 나머지 Properties 계산)</td></tr>
-  <tr><td>Dryness</td><td>-</td><td>Vapor Fraction(건도, 0.0~1.0) 입력. 압력과 건도의 조합으로 Properties 계산 <br>
-         (Dryness 입력 시 온도 입력필드는 공란이어야 함)</td></tr>
+  <tr><td>Vapor Fraction</td><td>-</td><td>Vapor Fraction(질량건도, 0.0~1.0) 입력. 압력과 질량건도의 조합으로 Properties 계산 <br>
+         (Vapor Fraction 입력 시 온도 입력필드는 공란이어야 함)</td></tr>
   <tr><td>Flow Rate</td><td>kg/h</td><td>유량 입력. 첨자 지원:<br>
           · 무첨자 또는 <code>m</code> : 질량유량 (kg/h)<br>
           · <code>v</code> 첨자 : 운전 상태 체적유량 (m³/h, v100)<br>
@@ -702,7 +687,7 @@ mass_stream 오브젝트는 콤보박스를 통해 6대 공학 열역학 패키�
   <tr><td>Enthalpy</td><td>kcal/kg</td><td>Stream의 엔탈피</td></tr>
   <tr><td>Entropy</td><td>kcal/kg·℃</td><td>Stream의 엔트로피</td></tr>
   <tr><td>CP</td><td>kcal/kg·℃</td><td>Stream의 정압비열</td></tr>
-  <tr><td>Dryness</td><td>-</td><td>Stream의 건도 (기상 분율)</td></tr>
+  <tr><td>Vapor Fraction</td><td>-</td><td>Stream의 질량건도 (기상 분율)</td></tr>
   <tr><td>Inlet_energy</td><td>kcal/kg</td><td>Stream의 내부에너지</td></tr>
   <tr><td>Flow_rate</td><td>kg/h</td><td>Stream의 유량</td></tr>
   <tr><td>Emis_NOx</td><td>ppmv</td><td>Stream의 NOx 배출량</td></tr>
@@ -724,7 +709,7 @@ M-sys 시뮬레이터에서 mass_stream이 지원하는 전체 가용 화학물�
 <div class="link-box">
   <b>🌐 외부 DB 화합물 및 물성 검색 도구 안내:</b><br>
   외부 DB를 사용하여 공정을 설계할 때 적용 가능한 1,481종의 화학물질 명칭, CAS 번호, 화학식 및 VLE 파라미터는 아래 웹 링크의 <b>M-sys Compounds Finder</b>를 참조하여 검색 및 복사하여 사용하시기 바랍니다.<br>
-  👉 <b>M-sys Compounds Finder 바로가기:</b> <a href="./m_sys_compounds_finder.html" target="_blank">M-sys Compounds Finder (1,481종 순수 물질 DB 검색)</a>
+  👉 <b>M-sys Compounds Finder 바로가기:</b> <a href="http://127.0.0.1:5500/m_sys_compounds_finder.html" target="_blank">M-sys Compounds Finder (1,481종 순수 물질 DB 검색)</a>
 </div>
 
 <!-- ============================== 3.2 turbine ============================== -->
@@ -1113,28 +1098,60 @@ NPSH Available:
 <h3 id="s37">3.7 exchanger</h3>
 <div class="object-summary">
   <div class="object-visual"><img src="img/exchanger.jpg" alt="exchanger object" class="object-thumb"></div>
-  <div class="object-desc">exchanger 오브젝트는 Stream 1(S1)과 Stream 2(S2) 사이의 열교환량 및 출구 상태를 계산합니다. LMTD 기반으로 필요 전열면적까지 산정할 수 있습니다.</div>
+  <div class="object-desc">exchanger 오브젝트는 Stream 1(S1)과 Stream 2(S2) 사이의 열교환량 및 출구 상태를 계산합니다. 필요 전열면적(UA)은 두 스트림의 엔탈피-온도(H-T) 곡선을 열량(Q) 구간별로 나누어 적분하는 <b>구분 적분법(Zone Analysis)</b>으로 산정하며, 내부 핀치와 온도 교차도 함께 검사합니다.</div>
 </div>
 
 <h4>1) 계산 이론</h4>
 <div class="formula-box">
 열교환기 기본 계산:
-  Q = U × A × LMTD × Eff
+  Q = U × A × LMTD(eq)
+  UA = U × A = ∫ dQ / ΔT(Q)    (0 → Q)
 
-  Q    : 열교환량 (W)
-  U    : 전열계수 (W/m²·K)
-  A    : 전열면적 (m²)
-  LMTD : 대수 평균 온도차 (℃)
-  Eff  : 열교환 효율 (0~1)
+  Q        : 전달열량 = 저온측이 받는 열량 (W)
+  U        : 전열계수 (W/m²·K)
+  A        : 필요 전열면적 (m²)
+  ΔT(Q)    : 열량축 위치 Q에서의 고온측 온도 - 저온측 온도 (K)
+  LMTD(eq) : 등가 대수 평균 온도차 = Q / UA (℃)
+  Eff      : 열교환 효율 (0~1),  Q = Eff × (고온측 방출열량)
 
-LMTD 계산 :
-  LMTD = (ΔT1 - ΔT2) / ln(ΔT1 / ΔT2)
+1. 열량(Q)과 출구 상태 결정
+  Design Basis(출구온도 또는 건도)로 한쪽 스트림의 출구 엔탈피를 구하고, 열수지로 다른 쪽 출구 엔탈피를 결정합니다.
+    저온측 흡수열량 = Eff × 고온측 방출열량
+  고온측/저온측은 두 스트림의 입구온도를 비교해 자동으로 판정합니다.
 
-  Parallel Flow:
-    ΔT1 = T_s1_in - T_s2_in,  ΔT2 = T_s1_out - T_s2_out
+2. H-T 곡선 작성
+  각 스트림의 엔탈피 h와 온도 T의 관계(일정 압력, 입구·출구 평균압)를 물성 계산으로 표로 만듭니다.
+    · 순수 성분 : 포화액·포화증기 엔탈피(상변화 시작/종료점)를 구간 경계(event)로 포함, 2상 구간은 등온
+    · 혼합물   : 기포점·이슬점 엔탈피를 구간 경계로 포함, 2상 구간은 온도가 변하는 곡선으로 처리
+  열량축 Q는 저온측 입구를 0, 저온측 출구를 Q_total로 하고, 두 스트림의 엔탈피는 Q에 비례하여 변합니다.
+    저온측 : h_c(Q) = h_c,in + Q / m_c
+    고온측 : h_h(Q) = h_h,out + (Q / Eff) / m_h    (손실열은 전달열량에 비례하여 분포한다고 가정)
 
-  Counter Flow:
-    ΔT1 = T_s1_in - T_s2_out,  ΔT2 = T_s1_out - T_s2_in
+3. 구분 적분 (적응형 구간 분할)
+  상변화 시작/종료점 등 event 위치로 열량축을 나누고, 구간 [Q0, Q1]마다 구간 LMTD를 적용합니다.
+    ΔT0 = T_hot(Q0) - T_cold(Q0),  ΔT1 = T_hot(Q1) - T_cold(Q1)
+    LMTD_zone = (ΔT0 - ΔT1) / ln(ΔT0 / ΔT1)      (ΔT0 ≈ ΔT1 이면 산술평균)
+    UA_zone   = ΔQ / LMTD_zone
+  구간을 반으로 나눈 UA와 나누기 전 UA의 상대 차이가 0.01%(1×10⁻⁴)를 넘으면 해당 구간을 다시 반으로 나눕니다(최대 400구간).
+  이를 반복하여 구간별 UA를 합산합니다.
+    UA = Σ UA_zone,    LMTD(eq) = Q / UA,    A = UA / U
+
+  Counter Flow  : 고온측 입구와 저온측 출구가 같은 열량축 위치에서 만납니다 (역류).
+  Parallel Flow : 고온측 입구와 저온측 입구가 같은 열량축 위치(Q = 0)에서 만납니다 (병류).
+
+4. 내부 핀치 및 온도 교차 검사
+  모든 구간 경계에서 ΔT(Q)를 계산하여 최소값(Pinch ΔT(min))과 그 위치(Q, 고온/저온 온도)를 구합니다.
+    · ΔT(Q) ≤ 0 인 지점이 있으면 온도 교차 또는 접근온도 0으로 판정하여 에러로 표시하고 UA를 산출하지 않습니다.
+    · Pinch ΔT(min) 이 5℃ 미만이면 경고(Calculation Issue)로 표시합니다.
+  말단(입·출구) ΔT가 양수여도 상변화 구간 등 내부에서 온도 교차가 발생할 수 있으므로 말단 LMTD만으로는 이를 알 수 없습니다.
+
+5. 참고값 (끝값 LMTD)
+  입·출구 온도만으로 계산한 기존 방식의 값을 참고용으로 함께 제공합니다.
+    LMTD(끝값) = (ΔT_a - ΔT_b) / ln(ΔT_a / ΔT_b)
+    Counter Flow :  ΔT_a = T_hot,in - T_cold,out,  ΔT_b = T_hot,out - T_cold,in
+    Parallel Flow:  ΔT_a = T_hot,in - T_cold,in,   ΔT_b = T_hot,out - T_cold,out
+  상변화나 비선형 H-T 곡선이 있으면 끝값 LMTD 기준 UA는 구분 적분 UA와 차이가 날 수 있습니다.
+  물성 곡선 작성에 실패하면 끝값 LMTD 기준 UA로 대체하고 에러로 표시합니다.
 
 Pinch Temperature (at Boiler)
   Pinch T = Exhaust gas outlet Temperature - Steam Saturation Temperature 
@@ -1203,50 +1220,60 @@ S1_in → Exchanger → S1_out
 <h4>4) Simulation Result</h4>
 <table>
   <tr><th>항목</th><th>단위</th><th>설명</th></tr>
-  <tr><td>Heat Duty</td><td>kW</td><td>실제 열교환량</td></tr>
-  <tr><td>Area</td><td>m²</td><td>필요 전열면적</td></tr>
-  <tr><td>LMTD</td><td>℃</td><td>대수 평균 온도차</td></tr>
-  <tr><td>UA Required</td><td>W/K</td><td>UA값 (열관류율 × 면적)</td></tr>
+  <tr><td>Heat Duty</td><td>kW</td><td>실제 열교환량 (저온측 흡수열량)</td></tr>
+  <tr><td>Area</td><td>m²</td><td>필요 전열면적 (UA ÷ U)</td></tr>
+  <tr><td>LMTD(eq)</td><td>℃</td><td>구분 적분 기준 등가 대수 평균 온도차 (Q ÷ UA)</td></tr>
+  <tr><td>UA Required</td><td>W/K</td><td>구분 적분으로 구한 UA값 (구간별 UA의 합)</td></tr>
   <tr><td>Temp(S1_out)</td><td>℃</td><td>Stream 1 출구 온도</td></tr>
   <tr><td>Temp(S2_out)</td><td>℃</td><td>Stream 2 출구 온도</td></tr>
+  <tr><td>Pinch ΔT(min)</td><td>K</td><td>열량축 전체에서의 최소 온도차와 그 위치(Q, 고온/저온 온도). 5℃ 미만이면 경고</td></tr>
+  <tr><td>UA(끝값 LMTD 참고)</td><td>W/K</td><td>입·출구 온도만으로 계산한 참고용 UA</td></tr>
 </table>
+<p>※ Print &gt; Report의 <b>Exchanger Analysis</b>에는 구분 적분 결과(T–Q 그래프, 구간별 Q start/Q end/ΔQ, ΔT, UA 및 UA 비율, 핀치)가 출력됩니다.</p>
 
 <!-- ============================== 3.8 economizer ============================== -->
 <h3 id="s38">3.8 economizer</h3>
 <div class="object-summary">
   <div class="object-visual"><img src="img/econo.jpg" alt="economizer object" class="object-thumb"></div>
   <div class="object-desc">economizer 오브젝트는 보일러의 급수를 가열하기 위한 열교환기로써 Design Mode와 Simulation Mode를 지원합니다. <br>
-  Design Mode에서는 설계 값을 계산하며, Simulation Mode에서는 Design Mode에서 계산된 값을 기반으로 변경후의 실제 열교환량과 출구 온도를 계산합니다.</div>
+  Design Mode에서는 <b>구분 적분법(Zone Analysis)</b>으로 설계 UA를 계산하며, Simulation Mode에서는 Design Mode에서 계산된 UA를 기반으로 변경후의 실제 열교환량과 출구 온도를 계산합니다.</div>
 </div>
 
 <h4>1) 계산 이론</h4>
 <div class="formula-box">
-Economizer 기본 계산 (열교환기 기본 계산과 동일):
-  Q = U × A × LMTD × Eff
+Economizer 기본 계산 (열교환기 기본 계산과 동일, 3.7 exchanger 참조):
+  Q = U × A × LMTD(eq)
+  UA = U × A = ∫ dQ / ΔT(Q)    (0 → Q)
 
-  Q    : 열교환량 (W)
-  U    : 전열계수 (W/m²·K)
-  A    : 전열면적 (m²)
-  LMTD : 대수 평균 온도차 (℃)
-  Eff  : 열교환 효율 (0~1)
+  Q        : 전달열량 = 급수(S2)가 받는 열량 (W)
+  U        : 전열계수 (W/m²·K)
+  A        : 필요 전열면적 (m²)
+  ΔT(Q)    : 열량축 위치 Q에서의 배기가스 온도 - 급수 온도 (K)
+  LMTD(eq) : 등가 대수 평균 온도차 = Q / UA (℃)
+  Eff      : 열교환 효율 (0~1),  Q = Eff × (가스측 방출열량)
 
-LMTD 계산 :
-  LMTD = (ΔT1 - ΔT2) / ln(ΔT1 / ΔT2)
-
-  Parallel Flow:
-    ΔT1 = T_s1_in - T_s2_in,  ΔT2 = T_s1_out - T_s2_out
-
-  Counter Flow:
-    ΔT1 = T_s1_in - T_s2_out,  ΔT2 = T_s1_out - T_s2_in
+구분 적분법:
+  1. 급수 출구온도(Design Basis)로 급수 출구 엔탈피와 Q를 구하고, 열수지로 가스 출구 엔탈피를 결정합니다.
+  2. 가스와 급수의 H-T 곡선을 만들고, 상변화 시작/종료점 등을 구간 경계로 하여 열량축(저온측 입구 = 0)을 나눕니다.
+  3. 구간 [Q0, Q1]마다 구간 LMTD를 적용합니다.
+       LMTD_zone = (ΔT0 - ΔT1) / ln(ΔT0 / ΔT1),   UA_zone = ΔQ / LMTD_zone
+     구간을 반으로 나눈 UA와의 상대 차이가 0.01%를 넘으면 구간을 다시 나눕니다(최대 400구간).
+  4. UA = Σ UA_zone,   LMTD(eq) = Q / UA,   A = UA / U
+  5. 모든 구간 경계에서 최소 온도차(Pinch ΔT(min))를 구합니다.
+       · ΔT(Q) ≤ 0 인 지점이 있으면 온도 교차로 에러 처리, Pinch ΔT(min) 5℃ 미만은 경고로 표시합니다.
+  입·출구 온도만으로 계산한 끝값 LMTD는 참고용(UA(끝값 LMTD 참고))으로만 제공합니다.
+       LMTD(끝값) = (ΔT_a - ΔT_b) / ln(ΔT_a / ΔT_b)
+       Counter Flow :  ΔT_a = T_hot,in - T_cold,out,  ΔT_b = T_hot,out - T_cold,in
+       Parallel Flow:  ΔT_a = T_hot,in - T_cold,in,   ΔT_b = T_hot,out - T_cold,out
 
 Approch Temperature (at Boiler)
   Approach T = Steam Saturation Temperature - Water Temperature from Economizer outlet
 
 [Design Mode]
-위의 계산이론을 기반으로 설계 기준에 따른 필요 전열면적과 전열계수 등을 계산합니다.
+위의 구분 적분법으로 설계 기준(급수 출구온도)에 따른 UA, 필요 전열면적(A), 핀치를 계산하고 설계 UA를 저장합니다.
 
 [Simulation Mode]
-Design Mode에서 계산된 전열면적(A) 및 전열계수(U)값을 기반으로 다음 수식을 기준으로 변경후의 실제 UA_op 값을 계산한 후 급수의 출구온도를 추정 계산합니다.
+Design Mode에서 계산된 설계 UA(구분 적분 기준)를 유량 변화에 따라 보정하여 운전 UA_op를 구합니다.
 
 UA_op = UA_design x {0.85 x (m_gas_op / m_gas_design)^0.7 + 0.15 x (m_water_op / m_water_design)^0.8}
 
@@ -1256,6 +1283,11 @@ UA_op = UA_design x {0.85 x (m_gas_op / m_gas_design)^0.7 + 0.15 x (m_water_op /
   m_gas_design   : Design Mode에서의 설계 배기가스 유량
   m_water_op     : Simulation Mode에서의 급수 유량
   m_water_design : Design Mode에서의 설계 급수 유량
+
+이후 구분 적분 UA(Q)가 UA_op와 같아지는 전달열량 Q를 이분법으로 풀이하여 급수 출구온도와 가스 출구온도를 구합니다.
+  · Q의 상한: 가스는 급수 입구온도까지 냉각, 급수는 가스 입구온도까지 가열되는 열역학적 한계
+  · 온도 교차가 생기는 Q는 필요 UA가 무한대인 것으로 취급하여 더 작은 Q로 이동합니다.
+  · 급수 출구에서 증기가 발생(건도 > 0)하면 에러로 표시합니다(급수 출구는 포화액 이하).
 </div>
 
 <h4>2) 포트 구성</h4>
@@ -1272,7 +1304,7 @@ S1_in → Economizer → S1_out
   <div class="input-capture">
     <div class="cap-title">Object Input</div>
     <div class="cap-row"><div class="cap-name">Design Basis</div><div class="cap-colon">:</div><div class="cap-box">Stream2:출구온도(℃)</div></div>
-    <div class="cap-row"><div class="cap-name">Outlet Value</div><div class="cap-colon">:</div><div class="cap-box">156.0</div></div>
+    <div class="cap-row"><div class="cap-name">Outlet Value</div><div class="cap-colon">:</div><div class="cap-box">150.0</div></div>
     <div class="cap-row"><div class="cap-name">U (W/m2K)</div><div class="cap-colon">:</div><div class="cap-box">160</div></div>
     <div class="cap-row"><div class="cap-name">Type</div><div class="cap-colon">:</div><div class="cap-box">counter</div></div>
     <div class="cap-row"><div class="cap-name">Press Drop(S1)</div><div class="cap-colon">:</div><div class="cap-box">0.1</div></div>
@@ -1284,7 +1316,7 @@ S1_in → Economizer → S1_out
 <table>
   <tr><th>필드명</th><th>기본값</th><th>설명</th></tr>
   <tr><td>Design Basis</td><td>Stream2:출구온도(℃)</td><td>Economizer 이므로 항상 일정(선택 없음)</td></tr>
-  <tr><td>Outlet Value</td><td>156.0</td><td>Economizer 급수 출구 온도(℃)</td></tr>
+  <tr><td>Outlet Value</td><td>150.0</td><td>Economizer 급수 출구 온도(℃)</td></tr>
   <tr><td>U (W/m²·K)</td><td>160</td><td>열관류율 (전열계수)</td></tr>
   <tr><td>Type</td><td>counter</td><td>유동 형태: <code>Counter Flow</code> 또는 <code>Parallel Flow</code></td></tr>
   <tr><td>Press Drop(S1)</td><td>0.1 kg/cm²</td><td>Stream 1 측 압력강하</td></tr>
@@ -1300,45 +1332,58 @@ S1_in → Economizer → S1_out
   <tr><th>항목</th><th>단위</th><th>설명</th></tr>
   <tr><td>[Design Mode]</td><td></td><td></td></tr>
   <tr><td>Heat Duty</td><td>kW</td><td>설계 열교환량</td></tr>
-  <tr><td>LMTD</td><td>℃</td><td>대수 평균 온도차</td></tr>
-  <tr><td>UA Required</td><td>W/K</td><td>UA값 (열관류율 × 면적)</td></tr>
+  <tr><td>LMTD(eq)</td><td>℃</td><td>구분 적분 기준 등가 대수 평균 온도차 (Q ÷ UA)</td></tr>
+  <tr><td>UA Required</td><td>W/K</td><td>구분 적분으로 구한 UA값 (구간별 UA의 합)</td></tr>
   <tr><td>Temp(S1_out)</td><td>℃</td><td>Stream 1 출구 온도</td></tr>
   <tr><td>Temp(S2_out)</td><td>℃</td><td>Stream 2 출구 온도</td></tr>
+  <tr><td>Pinch ΔT(min)</td><td>K</td><td>열량축 전체에서의 최소 온도차와 그 위치(Q, 고온/저온 온도). 5℃ 미만이면 경고</td></tr>
   <tr><td>[Simulation Mode]</td><td></td><td></td></tr>
-  <tr><td>Heat Duty</td><td>kW</td><td>실제 열교환량</td></tr>
-  <tr><td>LMTD</td><td>℃</td><td>대수 평균 온도차</td></tr>
-  <tr><td>UA Operation</td><td>W/K</td><td>운전 UA값 (열관류율 × 면적)</td></tr>
+  <tr><td>Heat Duty</td><td>kW</td><td>실제 열교환량 (구분 적분 UA(Q) = UA_op 를 만족하는 Q)</td></tr>
+  <tr><td>LMTD(eq)</td><td>℃</td><td>구분 적분 기준 등가 대수 평균 온도차</td></tr>
+  <tr><td>UA Operation</td><td>W/K</td><td>운전 UA값 (설계 UA를 유량 변화로 보정한 UA_op)</td></tr>
   <tr><td>Temp(S1_out)</td><td>℃</td><td>Stream 1 출구 온도</td></tr>
   <tr><td>Temp(S2_out)</td><td>℃</td><td>Stream 2 출구 온도</td></tr>
+  <tr><td>Pinch ΔT(min)</td><td>K</td><td>운전 조건에서의 최소 온도차와 그 위치</td></tr>
 </table>
+<p>※ Print &gt; Report의 <b>Exchanger Analysis</b>에는 구분 적분 결과(T–Q 그래프, 구간별 Q start/Q end/ΔQ, ΔT, UA 및 UA 비율, 핀치)가 출력됩니다.</p>
 
 <!-- ============================== 3.9 evaporator ============================== -->
 <h3 id="s39">3.9 evaporator</h3>
 <div class="object-summary">
   <div class="object-visual"><img src="img/evapo.jpg" alt="evaporator object" class="object-thumb"></div>
   <div class="object-desc">evaporator 오브젝트는 스팀을 생산하기 위한 열교환기로써 Design Mode와 Simulation Mode를 지원합니다. <br>
-  Design Mode에서는 설계 값을 계산하며, Simulation Mode에서는 Design Mode에서 계산된 값을 기반으로 변경후의 실제 열교환량과 출구 온도를 계산합니다.</div>
+  Design Mode에서는 <b>구분 적분법(Zone Analysis)</b>으로 설계 UA를 계산하며, Simulation Mode에서는 Design Mode에서 계산된 UA를 기반으로 변경후의 실제 열교환량과 출구 온도를 계산합니다.</div>
 </div>
 
 <h4>1) 계산 이론</h4>
 <div class="formula-box">
-Evaporator 기본 계산 (열교환기 기본 계산과 동일):
-  Q = U × A × LMTD × Eff
+Evaporator 기본 계산 (열교환기 기본 계산과 동일, 3.7 exchanger 참조):
+  Q = U × A × LMTD(eq)
+  UA = U × A = ∫ dQ / ΔT(Q)    (0 → Q)
 
-  Q    : 열교환량 (W)
-  U    : 전열계수 (W/m²·K)
-  A    : 전열면적 (m²)
-  LMTD : 대수 평균 온도차 (℃)
-  Eff  : 열교환 효율 (0~1)
+  Q        : 전달열량 = 물측(급수)이 받는 열량 (W)
+  U        : 전열계수 (W/m²·K)
+  A        : 필요 전열면적 (m²)
+  ΔT(Q)    : 열량축 위치 Q에서의 배기가스 온도 - 물측 온도 (K)
+  LMTD(eq) : 등가 대수 평균 온도차 = Q / UA (℃)
+  Eff      : 열교환 효율 (0~1),  Q = Eff × (가스측 방출열량)
 
-LMTD 계산 :
-  LMTD = (ΔT1 - ΔT2) / ln(ΔT1 / ΔT2)
+구분 적분법:
+  1. 물측 열량(스팀 + 블로우다운)으로 Q를 구하고, 열수지로 가스 출구 엔탈피를 결정합니다.
+  2. 가스와 물측의 H-T 곡선을 만들고, 구간 경계(event)로 열량축(저온측 입구 = 0)을 나눕니다.
+  3. 구간 [Q0, Q1]마다 구간 LMTD를 적용합니다.
+       LMTD_zone = (ΔT0 - ΔT1) / ln(ΔT0 / ΔT1),   UA_zone = ΔQ / LMTD_zone
+     구간을 반으로 나눈 UA와의 상대 차이가 0.01%를 넘으면 구간을 다시 나눕니다(최대 400구간).
+  4. UA = Σ UA_zone,   LMTD(eq) = Q / UA,   A = UA / U
+  5. 모든 구간 경계에서 최소 온도차(Pinch ΔT(min))를 구합니다.
+       · ΔT(Q) ≤ 0 인 지점이 있으면 온도 교차로 에러 처리, Pinch ΔT(min) 5℃ 미만은 경고로 표시합니다.
+  입·출구 온도만으로 계산한 끝값 LMTD는 참고용으로만 제공합니다.
 
-  Parallel Flow:
-    ΔT1 = T_s1_in - T_s2_in,  ΔT2 = T_s1_out - T_s2_out
-
-  Counter Flow:
-    ΔT1 = T_s1_in - T_s2_out,  ΔT2 = T_s1_out - T_s2_in
+드럼형 증발기 가정 (물측 곡선):
+  과냉 급수는 드럼에서 포화수와 섞이므로, 물측 곡선 전체를 포화온도(T_sat)의 등온으로 봅니다.
+  따라서 Zone Analysis 그래프의 물측(Cold) 선은 급수 입구온도부터가 아니라 포화온도에서 시작하는 수평선으로 표시되며,
+  가스 출구온도는 항상 포화온도 이상이고 핀치는 가스 출구 쪽에 생깁니다.
+  (급수의 과냉 예열 열량은 Q에는 포함되지만 그래프에서 별도 구간으로 나타나지 않습니다.)
 
 Pinch Temperature (at Boiler)
   Pinch T = Exhaust Gas Outlet Temperature - Steam Saturation Temperature
@@ -1360,14 +1405,19 @@ Pinch Temperature (at Boiler)
   Q_total_water = Q_steam + Q_blowdown
 
 [Design Mode]
-위의 계산이론을 기반으로 설계 기준에 따른 필요 전열면적과 전열계수 등을 계산합니다.
+위의 구분 적분법으로 물측 열량(Q_total_water)을 전달열량으로 하여 UA, 필요 전열면적(A), 핀치와 가스 출구온도를 계산하고 설계 UA를 저장합니다.
 
 [Simulation Mode]
-1. UA_op = UA_design x (m_gas_op / m_gas_design)^0.6 
-2. NTU = UA_op / C_min, C_min = m_gas_op x Cp_gas
-3. 유용도(Eff) = 1 - exp(-NTU) = Q_actual / Q_max
-4. Q_actual = Cp_gas x (T_gas_in - T_gas_out)
-   Q_max    = Cp_gas x (T_gas_in - T_water_in)
+1. UA_op = UA_design x (m_gas_op / m_gas_design)^0.6
+     UA_design : Design Mode에서 계산된 설계 UA값 (구분 적분 기준)
+     m_gas_op / m_gas_design : 운전 / 설계 배기가스 유량
+2. 구분 적분 UA(Q)가 UA_op와 같아지는 전달열량 Q를 이분법으로 풀이합니다.
+     · 물측: 급수 전량이 증기분(1 - f_blowdown)만 증발하여 포화 2상 혼합물(h_mix)로 나가며, 물측 온도는 전 구간 포화온도입니다.
+         h_mix = h_f + (1 - f_blowdown) × (h_g - h_f)
+     · 급수량(증기 발생량)은 Q에 따라 결정되는 값입니다.
+         m_feedwater = Q / (h_mix - h_feedwater_inlet)
+     · Q의 상한: 가스 출구온도가 포화온도에 이르는 열량 (열역학적 한계)
+3. 풀이된 Q로 가스 출구온도, 스팀 유량, 블로우다운 유량, 필요 급수량을 계산합니다.
 </div>
 
 <h4>2) 포트 구성</h4>
@@ -1418,28 +1468,31 @@ S1_in(배기입구)   →    Evaporator    → S2_out (배기가스출구)
   <tr><td>Useful Heat Duty</td><td>kW</td><td>유효 열교환량 (스팀 생산량 기준)</td></tr>
   <tr><td>Blowdown Heat Duty</td><td>kW</td><td>블로우다운 열량</td></tr>
   <tr><td>Heat Loss</td><td>kW</td><td>열 손실량 (효율 손실)</td></tr>
-  <tr><td>Area</td><td>m²</td><td>열교환 면적</td></tr>
-  <tr><td>LMTD</td><td>℃</td><td>대수 평균 온도차</td></tr>
-  <tr><td>UA_design</td><td>W/K</td><td>설계 UA값 (열관류율 × 면적)</td></tr>
+  <tr><td>Area</td><td>m²</td><td>열교환 면적 (UA ÷ U)</td></tr>
+  <tr><td>LMTD(eq)</td><td>℃</td><td>구분 적분 기준 등가 대수 평균 온도차 (Q ÷ UA)</td></tr>
+  <tr><td>UA_design</td><td>W/K</td><td>구분 적분으로 구한 설계 UA값 (구간별 UA의 합)</td></tr>
   <tr><td>Temp(S1_out)</td><td>℃</td><td>배기가스 출구 온도</td></tr>
   <tr><td>Temp(S4_out)</td><td>℃</td><td>스팀 출구 온도 (포화온도)</td></tr>
+  <tr><td>Pinch ΔT(min)</td><td>K</td><td>최소 온도차와 그 위치(Q, 고온/저온 온도). 드럼형 가정에 따라 가스 출구 쪽에서 발생. 5℃ 미만이면 경고</td></tr>
   <tr><td>Required Feed Water</td><td>kg/h</td><td>필요한 급수량</td></tr>
   <tr><td>[Simulation Mode]</td><td></td><td></td></tr>
-  <tr><td>Total Heat Duty</td><td>kW</td><td>운전 열교환량</td></tr>
+  <tr><td>Total Heat Duty</td><td>kW</td><td>운전 열교환량 (구분 적분 UA(Q) = UA_op 를 만족하는 Q)</td></tr>
   <tr><td>Gas-side Heat Duty</td><td>kW</td><td>가스의 순수 열교환량</td></tr>
   <tr><td>Useful Heat Duty</td><td>kW</td><td>유효 열교환량 (스팀 생산량 기준)</td></tr>
   <tr><td>Blowdown Heat Duty</td><td>kW</td><td>블로우다운 열량</td></tr>
   <tr><td>Heat Loss</td><td>kW</td><td>열 손실량 (효율 손실)</td></tr>
-  <tr><td>LMTD</td><td>℃</td><td>대수 평균 온도차</td></tr>
-  <tr><td>UA_actual</td><td>W/K</td><td>운전 UA값</td></tr>
+  <tr><td>LMTD(eq)</td><td>℃</td><td>구분 적분 기준 등가 대수 평균 온도차</td></tr>
+  <tr><td>UA_actual</td><td>W/K</td><td>운전 UA값 (UA_op)</td></tr>
   <tr><td>Temp(S1_out)</td><td>℃</td><td>배기가스 출구 온도</td></tr>
   <tr><td>Temp(S4_out)</td><td>℃</td><td>스팀 출구 온도 (포화온도)</td></tr>
+  <tr><td>Pinch ΔT(min)</td><td>K</td><td>운전 조건에서의 최소 온도차와 그 위치</td></tr>
   <tr><td>Required Feed Water</td><td>kg/h</td><td>필요 급수량</td></tr>
   <tr><td>Steam Flow</td><td>kg/h</td><td>생산되는 스팀 유량</td></tr>
   <tr><td>Blowdown Flow</td><td>kg/h</td><td>블로우다운 유량</td></tr>
   <tr><td>Inner Iterations</td><td></td><td>내부 반복 횟수</td></tr>
   <tr><td>Required Actual Residual</td><td>kg/h</td><td>필요급수량과 실제급수량 차이</td></tr>
 </table>
+<p>※ Print &gt; Report의 <b>Exchanger Analysis</b>에는 구분 적분 결과(T–Q 그래프, 구간별 Q start/Q end/ΔQ, ΔT, UA 및 UA 비율, 핀치)가 출력됩니다.</p>
 
 <!-- ============================== 3.10 mixer ============================== -->
 <h3 id="s310">3.10 mixer</h3>
@@ -1741,6 +1794,12 @@ NOx 환산 (O₂ 기준 보정):
 
 <h4>1) 계산 이론</h4>
 <div class="formula-box">
+[계산 순서]
+  1. 연료 유량·조성·온도는 연료 포트(fuel_in), 배기가스(공기) 유량·조성·온도·압력은 배기가스 입력 포트(s1_in)에서 받습니다.
+  2. 연료 성분별 화학양론으로 필요 O2와 생성물(CO2, H2O, N2)을 계산합니다.
+  3. 인입 배기가스의 O2로 완전 연소가 가능한지 확인하고, 연소 후 배기가스 조성과 유량을 구합니다.
+  4. 연료 발열량(LHV)과 현열을 포함한 에너지 수지로 연소 후 배기가스 온도를 구합니다.
+
 [연소 화학양론]
   연료 성분별 연소:
     탄화수소(CnHm): CnHm + (n + m/4)O2 → nCO2 + (m/2)H2O
@@ -1751,9 +1810,62 @@ NOx 환산 (O₂ 기준 보정):
     부탄(C4H10)  : C4H10 + 6.5O2 → 4CO2 + 5H2O  
     질소(N2)     : 불활성 가스
 
+  산소 함유 연료(CxHyOz)와 수소(H2), 일산화탄소(CO)도 같은 방식으로 계산합니다.
+    CxHyOz : 필요 O2 = x + y/4 - z/2 (mol O2 / mol 연료)
+    H2     : H2 + 0.5O2 → H2O
+    CO     : CO + 0.5O2 → CO2
+    NH3    : 4NH3 + 3O2 → 2N2 + 6H2O (연료 중 N은 N2로 배출되며 NOx 생성 반응은 포함하지 않습니다.)
+
+  연료 성분별 몰유량(kmol/h) = 연료 질량유량 × 질량분율 ÷ 분자량
+    O2 필요량(Ao) = Σ (C + H/4 - O/2) × 연료 몰유량
+    생성 CO2      = Σ C × 연료 몰유량
+    생성 H2O      = Σ (H/2) × 연료 몰유량
+    생성 N2       = Σ (N/2) × 연료 몰유량
+  * 연료 조성은 질량분율이며, 합이 1을 넘으면 % 입력으로 보고 100으로 나눈 뒤 합이 1이 되도록 정규화합니다.
+
+[인입 배기가스와 O2 조건]
+  인입 배기가스에서 CO2, H2O, O2, N2, Ar 성분만 연소 계산에 사용하며 합이 1이 되도록 정규화합니다.
+  공급 O2 = 인입 배기가스의 O2 몰유량
+  · 공급 O2 < 필요 O2(Ao) 이면 연소를 계산하지 않고 산소 부족 에러로 표시합니다.
+  · 연료 스트림에 가연성 성분이 없거나, 유량이 0 이하이면 에러로 표시합니다.
+
+[연소 후 배기가스 조성]
+  연소 후 몰유량(kmol/h):
+    CO2 = 인입 CO2 + 생성 CO2
+    H2O = 인입 H2O + 생성 H2O
+    N2  = 인입 N2  + 생성 N2
+    O2  = 공급 O2 - 필요 O2(Ao)  (잔여 산소)
+    Ar  = 인입 Ar
+  출구 질량유량 = Σ (몰유량 × 분자량),  표준 체적유량(Nm³/h) = 총 몰유량 × 22.414
+  출구 O2(건조 기준) = O2 몰분율 ÷ (1 - H2O 몰분율) × 100 (%)
+  * 완전 연소(CO, 미연분 없음)를 전제로 하며 모든 연료가 연소된다고 가정합니다.
+
 [burner의 가열 열량]
   Q_eff = LHV_total × (Eff / 100)  (kcal/h)
   * 연료의 계산은 저위발열량(LHV) 기준으로 수행됩니다.
+  * LHV_total = Σ (성분별 몰 저위발열량 × 연료 몰유량),  1 kJ = 0.239 kcal 로 환산
+  * HHV, LHV (kcal/kg, kcal/Nm³)는 연료 질량유량과 연료 표준 체적유량으로 나눈 값입니다.
+  * Eff는 발열량 중 배기가스에 전달되는 비율이며, 화학양론(연소 반응량)에는 영향을 주지 않습니다.
+
+[출구 온도 계산 (에너지 수지)]
+  기준온도 T_ref = 25℃ (298.15 K)에서의 엔탈피를 기준으로 합니다.
+    연료 현열      Q_fuel = m_fuel × [h_fuel(T_fuel) - h_fuel(25℃)]   (연료온도가 25℃이면 0)
+    인입 가스 현열 Q_air  = m_in × [h_in(T_in) - h_in(25℃)]
+    총 투입 에너지 = Q_eff + Q_fuel + Q_air
+
+    h_out(T_out) = h_prod(25℃) + (Q_eff + Q_fuel + Q_air) / m_out
+
+  h_prod : 연소 후 배기가스 조성의 비엔탈피 (열역학 패키지의 물성 사용)
+  m_out  : 연소 후 배기가스 질량유량
+  위 식을 만족하는 출구온도 T_out을 엔탈피 기준으로 풀이하여 구하고, 출구 압력은 입력 압력과 같습니다(압력강하 없음).
+  연소 후 배기가스의 밀도, 비체적, 엔트로피, 비열, 내부에너지 등은 T_out, 압력, 조성으로 계산합니다.
+
+[NOx 농도 환산]
+  NOx_Emis 입력 시: 입력한 NOx를 입력한 O2 Conc. 기준값으로 사용하며, O2 Conc. 미입력 시 15%로 간주합니다.
+  NOx_Emis 미입력 시: 인입 배기가스 NOx(value12)와 인입 가스의 건조 O2% 기준값을 사용합니다.
+  출구 건조 O2% 기준으로 환산하여 출력합니다.
+    NOx_out = NOx_in × (21 - O2_out,dry) / (21 - O2_기준)
+  * 연료 연소에 의한 NOx 생성량은 계산하지 않으며 입력 또는 인입값을 환산만 합니다.
 </div>
 
 <h4>2) 포트 구성</h4>
@@ -1807,16 +1919,58 @@ NOx 환산 (O₂ 기준 보정):
 
 <h4>1) 계산 이론</h4>
 <div class="formula-box">
-SCR 반응식 (Urea 기반):
+[입력 O2 기준 변환]
+  입구 배기가스 조성의 질량분율을 체적분율(몰분율)로 바꾸어 건조 O2 농도를 구합니다.
+  동일한 표준 O2 기준에서 입·출구 NOx 농도를 비교할 수 있도록 다음 식으로 변환합니다.
+
+    NOx(O2,to) = NOx(O2,from) × (21 - O2,to) / (21 - O2,from)
+
+  O2 Conc.(%)는 사용자가 지정한 표준 O2 기준이며, 입구 NOx와 목표 출구 NOx를 이 기준으로 맞춥니다.
+  제거율은 변환 후 농도의 차이를 기준으로 계산합니다.
+
+SCR 반응식 (Urea 기반, 이론적 소비량):
   CO(NH2)2 + 2NO + 0.5O2 → 2N2 + CO2 + 2H2O
 
 NOx 제거량:
-  NO_removed = (NOx_in - NOx_out) × Q_dry / 1,000,000 / 22.414  (kmol/h)
+  목표 출구 농도를 사용자가 지정한 O2 기준에서 입구 건조 O2 기준으로 다시 변환합니다.
+  실제 제거 농도(ppmv) = max(0, NOx_in,actual - NOx_out,actual)
+  NO_removed = 제거 농도 × Q_dry / 1,000,000 / 22.414  (kmol/h)
 
 요소수 사용량:
   Urea_mol = NO_removed / 2  (kmol/h)
-  urea_pure = Urea_mol × 60.06  (kg/h)
-  Urea_solution = urea_pure × 당량비 / (Urea농도/100)  (kg/h)
+  urea_pure = Urea_mol × 60  (kg/h)
+  Urea_solution = urea_pure × 당량비 / (Urea 농도/100)  (kg/h)
+  요소수 밀도(kg/L) = 1 + 0.335 × (Urea 농도/100)
+  Urea_solution(L/h) = Urea_solution(kg/h) / 요소수 밀도
+
+분무수와 배기가스 수분:
+  순수 요소 주입량 = urea_pure × 당량비
+  원액 요소수 중 물 = Urea_solution × (1 - Urea 농도/100)
+  희석 후 전체 수분 = 순수 요소 주입량 / (분무 요소농도/100) - 순수 요소 주입량
+  추가 분사수 = max(0, 희석 후 전체 수분 - 원액 요소수 중 물)
+
+  Spray_Urea_Constru(%)는 배기가스에 직접 분무되는 희석 요소수 농도입니다.
+  이 수치가 0이면 추가 분사수는 0으로 두고 원액 요소수 중 물만 배기가스로 유입됩니다.
+  반응에서 소비되는 O2, 생성되는 CO2/N2/H2O 및 순수 요소/암모니아 유입은 출구 조성에 별도로 더하지 않습니다.
+
+[열수지와 출구 상태]
+  물 유입량 = 희석 후 전체 수분 (Spray_Urea_Constru > 0) 또는 원액 요소수 중 물
+  출구 질량유량 = 입구 배기가스 질량유량 + 물 유입량
+  출구 조성은 입구 질량조성에 물 유입량을 더한 후 다시 정규화합니다.
+
+  물 엔탈피는 15℃ 액체 물 기준 63,000 J/kg로 사용합니다.
+    h_mix = (h_in × m_in + 63,000 × m_water) / m_out
+    T_out = T_in - (h_in - h_mix) / Cp_in
+  출구 압력은 입구 압력과 같고, 출구 밀도는 새 조성·온도·압력으로 계산합니다.
+
+[NOx 배출량과 촉매 체적]
+  목표 출구 NOx는 실제 출구 건조 O2 농도 기준으로 다시 환산하여 하류 출력(value12)으로 전달합니다.
+  NO2 분자량 46.0055 kg/kmol을 사용하여 실제 NOx 질량 배출량을 계산합니다.
+    NOx(kg/h) = NOx_out,actual × Q_dry,out / 1,000,000 × 46.0055 / 22.414
+  촉매 체적 = 출구 습배기 표준 유량 / SV
+
+  Urea 오브젝트의 SV는 이름표에 기재된 대로 STD, Wet 기준입니다.
+  유량, 조성, Cp(value7) 또는 필수 입력이 없거나 숫자로 해석할 수 없으면 계산하지 않습니다.
 </div>
 
 <h4>2) 포트 구성</h4>
@@ -1831,7 +1985,7 @@ NOx 제거량:
     <div class="cap-row"><div class="cap-name">Urea_Constru.(%)</div><div class="cap-colon">:</div><div class="cap-box">40</div></div>
     <div class="cap-row"><div class="cap-name">Equiv_Ratio(-)</div><div class="cap-colon">:</div><div class="cap-box">1.02</div></div>
     <div class="cap-row"><div class="cap-name">Spray_Urea_Constru(%)</div><div class="cap-colon">:</div><div class="cap-box">20</div></div>
-    <div class="cap-row"><div class="cap-name">SV (h⁻¹)</div><div class="cap-colon">:</div><div class="cap-box">5000</div></div>
+    <div class="cap-row"><div class="cap-name">SV (STD, Wet)</div><div class="cap-colon">:</div><div class="cap-box">5000 h⁻¹</div></div>
   </div>
   <div class="input-table">
 <table>
@@ -1841,7 +1995,7 @@ NOx 제거량:
   <tr><td>Urea_Constru.(%)</td><td>%</td><td>요소수(Urea 수용액)의 농도 (%)</td></tr>
   <tr><td>Equiv_Ratio(-)</td><td>-</td><td>당량비 직접입력, 기준값 1.0 (실제 1.0~2.0)</td></tr>
   <tr><td>Spray_Urea_Constru(%)</td><td>%</td><td>배기가스에 직접 분무되는 희석 요소수 농도 (%)</td></tr>
-  <tr><td>SV (h⁻¹)</td><td>h⁻¹</td><td>촉매 Space Velocity 기준값</td></tr>
+  <tr><td>SV (h⁻¹, based on STD, Wet)</td><td>h⁻¹</td><td>출구 습배기 표준 유량 기준 촉매 Space Velocity (기본 5000)</td></tr>
 </table>
   </div>
 </div>
@@ -1856,11 +2010,10 @@ NOx 제거량:
   <tr><td>Urea Concentration</td><td>%</td><td>요소수 농도</td></tr>
   <tr><td>Equivalence Ratio</td><td>-</td><td>당량비</td></tr>
   <tr><td>Urea Consumption</td><td>kg/h (L/h)</td><td>요소수 사용량</td></tr>
-  <tr><td>Water in Urea</td><td>kg/h</td><td>요소수 내 물 함량</td></tr>
   <tr><td>Water Spray (added)</td><td>kg/h</td><td>추가 분사수량</td></tr>
   <tr><td>Water Total to Gas</td><td>kg/h</td><td>배기가스에 유입되는 총 수분량</td></tr>
   <tr><td>NOx Emission Amount (actual)</td><td>kg/h</td><td>실제 NOx 질량 배출량</td></tr>
-  <tr><td>Catalytic Area</td><td>m³</td><td>계산된 촉매 체적</td></tr>
+  <tr><td>Catalytic Area</td><td>m³</td><td>출구 습배기 표준 유량을 SV(STD, Wet)로 나눈 촉매 체적</td></tr>
 </table>
 
 <!-- ============================== 3.17 scr_ammonia ============================== -->
@@ -1872,16 +2025,50 @@ NOx 제거량:
 
 <h4>1) 계산 이론</h4>
 <div class="formula-box">
-SCR 반응식 (Ammonia 기반):
+[입력 O2 기준 변환]
+  입구 배기가스 조성의 질량분율을 체적분율(몰분율)로 바꾸어 건조 O2 농도를 구합니다.
+  사용자가 지정한 O2 기준과 입구 기준 사이에서 NOx 농도를 변환합니다.
+
+    NOx(O2,to) = NOx(O2,from) × (21 - O2,to) / (21 - O2,from)
+
+SCR 반응식 (Ammonia 기반, 이론적 소비량):
   2NO + 2NH3 + ½O2 → 2N2 + 3H2O
 
 NOx 제거량:
-  NO_removed = (NOx_in - NOx_out) × Q_dry / 1,000,000 / 22.414  (kmol/h)
+  NOx_in은 입구 건조 O2 기준에서 O2 Conc.(%) 기준으로 변환한 값입니다.
+  NOx_removed,ppm = max(0, NOx_in,std - NOx_out,std)
+  NO_removed = NOx_removed,ppm × Q_dry,in / 1,000,000 / 22.414  (kmol/h)
 
 암모니아 수용액 사용량:
   NH3_mol = NO_removed  (kmol/h)
   NH3_pure = NH3_mol × 17.031  (kg/h)
-  Ammonia_solution = NH3_pure × 당량비 / (NH3농도/100)  (kg/h)
+  Ammonia_solution = NH3_pure × 당량비 / (NH3 농도/100)  (kg/h)
+  암모니아 수용액 밀도(kg/L) = 1 - 0.318 × (NH3 농도/100)
+  Ammonia_solution(L/h) = Ammonia_solution(kg/h) / 암모니아 수용액 밀도
+
+  수용액 중 물 = Ammonia_solution × (1 - NH3 농도/100)
+  당량비는 암모니아 수용액 사용량에 적용되지만, 순수 NH3·소모 O2·SCR 반응 생성물은 출구 조성에 별도로 더하지 않습니다.
+
+[열수지와 출구 상태]
+  출구 질량유량 = 입구 배기가스 질량유량 + 수용액 중 물
+  출구 조성은 입구 질량조성에 수용액 중 물을 더한 후 다시 정규화합니다.
+  물 엔탈피는 15℃ 액체 물 기준 63,000 J/kg로 사용합니다.
+
+    h_mix = (h_in × m_in + 63,000 × m_water) / m_out
+    T_out = T_in - (h_in - h_mix) / Cp_in
+
+  출구 압력은 입구 압력과 같고, 출구 밀도는 새 조성·온도·압력으로 계산합니다.
+
+[NOx 배출량과 촉매 체적]
+  목표 출구 NOx는 입구 건조 O2 기준으로 환산하여 실제 질량 배출량을 계산합니다.
+  NO2 분자량 46.0055 kg/kmol을 사용합니다.
+    NOx(kg/h) = NOx_out,actual × Q_dry,in / 1,000,000 × 46.0055 / 22.414
+
+  촉매 체적 = 출구 실제 습배기 체적유량 / SV
+  여기서 실제 습배기 체적유량은 출구 총 질량유량 / 출구 밀도입니다.
+  하류 value12에는 사용자가 지정한 표준 O2 기준의 NOx_out 값을 전달합니다.
+
+  유량, 조성, Cp(value7) 또는 필수 입력이 없거나 숫자로 해석할 수 없으면 계산하지 않습니다.
 </div>
 
 <h4>2) 포트 구성</h4>
@@ -1904,7 +2091,7 @@ NOx 제거량:
   <tr><td>O2 Conc.(%)</td><td>%</td><td>NOx 농도의 기준 O₂ 농도 (건조, %)</td></tr>
   <tr><td>Ammonia_Constru.(%)</td><td>%</td><td>암모니아 수용액의 NH₃ 농도 (%)</td></tr>
   <tr><td>Equiv_Ratio(-)</td><td>-</td><td>당량비 직접입력 (최적 0.8~1.2)</td></tr>
-  <tr><td>SV (h⁻¹)</td><td>h⁻¹</td><td>촉매 Space Velocity 기준값</td></tr>
+  <tr><td>SV (h⁻¹)</td><td>h⁻¹</td><td>출구 실제 습배기 체적유량 기준 촉매 Space Velocity (기본 5000)</td></tr>
 </table>
   </div>
 </div>
@@ -1919,12 +2106,9 @@ NOx 제거량:
   <tr><td>Ammonia Concentration</td><td>%</td><td>암모니아 수용액 농도</td></tr>
   <tr><td>Equivalence Ratio</td><td>-</td><td>당량비</td></tr>
   <tr><td>NH3 Consumption</td><td>kg/h (L/h)</td><td>암모니아 수용액 소비량</td></tr>
-  <tr><td>Pure NH3 (actual)</td><td>kg/h</td><td>순수 NH₃ 양 (당량비 포함)</td></tr>
-  <tr><td>O2 for Reaction</td><td>kmol/h</td><td>반응 소요 O₂ 몰유량</td></tr>
-  <tr><td>Water in NH3 Solution</td><td>kg/h</td><td>암모니아 수용액 내 물 함량</td></tr>
   <tr><td>Water Total to Gas</td><td>kg/h</td><td>배기가스에 유입되는 총 수분량</td></tr>
   <tr><td>NOx Emission Amount (actual)</td><td>kg/h</td><td>실제 NOx 질량 배출량</td></tr>
-  <tr><td>Catalytic Area</td><td>m³</td><td>계산된 촉매 체적</td></tr>
+  <tr><td>Catalytic Area</td><td>m³</td><td>출구 실제 습배기 체적유량(m³/h)을 SV로 나눈 촉매 체적</td></tr>
 </table>
 
 <!-- ============================== 3.18 control_adjust ============================== -->
@@ -2148,7 +2332,7 @@ NOx 제거량:
   <tr><th>항목</th><th>단위</th></tr>
   <tr><td>Temperature</td><td>℃</td></tr>
   <tr><td>Pressure</td><td>kg/cm²</td></tr>
-  <tr><td>Dryness</td><td>-</td></tr>
+  <tr><td>Vapor Fraction</td><td>-</td></tr>
   <tr><td>Density</td><td>kg/m³</td></tr>
   <tr><td>Enthalpy</td><td>kcal/kg</td></tr>
   <tr><td>Entropy</td><td>kcal/kg·K</td></tr>
@@ -2168,225 +2352,37 @@ NOx 제거량:
 
 <h3 id="s41">4.1 Case Study 사용설명</h3>
 <p> 
-<h4>1. Input Overrides</h4> 
-<ul>
+<h4>[Input Overrides]</h4> 
 <h4>1) Add Case</h4>
 <ul><li>버튼을 누르면 Case가 추가되며, 최대 20개까지 Case를 생성할 수 있습니다.</li></ul>
-</ul>
+<h4>2) Remove Case</h4>
+<ul><li>선택한 Case를 삭제합니다.</li></ul>
+<h4>3) Rename Case</h4>
+<ul><li>선택한 Case의 이름을 변경할 수 있습니다.</li></ul>
+<h4>4) Add Input</h4>
+<ul><li>선택한 Case에 새로운 Object 항목을 추가합니다.</li></ul>
+<h4>5) Remove Input</h4>
+<ul><li>선택한 Case에서 Object 항목을 삭제합니다.</li></ul>
 
-<ul>
- <h4>2) Remove Case</h4>
- <ul><li>선택한 Case를 삭제합니다.</li></ul>
-</ul>
-
-<ul>
- <h4>3) Rename Case</h4>
- <ul><li>선택한 Case의 이름을 변경할 수 있습니다.</li></ul>
-</ul>
-
-<ul>
- <h4>4) Add Input</h4>
- <ul><li>선택한 Case에 새로운 Object 항목을 추가합니다.</li></ul>
-</ul>
-
-<ul>
- <h4>5) Remove Input</h4>
- <ul><li>선택한 Case에서 Object 항목을 삭제합니다.</li></ul>
-</ul>
-
-<h4>2. Result</h4>
-<ul>
- <h4>1) Add Result</h4>
- <ul><li>선택한 Case에 새로운 Object 항목을 추가합니다.</li></ul>
-</ul>
-
-<ul>
+<h4>[Result]</h4>
+<h4>1) Add Result</h4>
+<ul><li>선택한 Case에 새로운 Object 항목을 추가합니다.</li></ul>
 <h4>2) Remove Result</h4>
- <ul><li>선택한 Case에서 Object 항목을 삭제합니다.</li></ul>
-</ul>
+<ul><li>선택한 Case에서 Object 항목을 삭제합니다.</li></ul>
 
-<h4>3. Button</h4>
+<h4>[CASE STUDY 버튼]</h4>
+<ul><li>CASE STUDY 버튼을 누르면 입력된 Case별로 계산이 수행되고, 결과가 Result 리스트에 업데이트됩니다.</li></ul>
 
+<h4>[CSV 저장 버튼]</h4>
 <ul>
- <h4>1) 탭의 추가/삭제/이름변경</h4>
- <ul>
-  <li>Add Case : 버튼을 누르면 탭이 한개씩 추가됩니다.</li>
-  <li>Remove Case : 선택한 탭을 삭제합니다.</li>
-  <li>Rename Case : 선택한 탭의 이름을 변경할 수 있습니다.</li>
-  <li>탭의 이동 : 탭을 드래그하면 탭의 이동을 통해 순서를 변경할 수 있습니다.</li>
- </ul>
+  <li>CSV 저장 버튼을 누르면 계산된 Result 리스트의 내용을 CSV 파일로 저장할 수 있습니다.</li>
+  <li>저장되는 CSV 파일은 각 Case별로 Object 항목과 계산 결과가 포함된 형태로 구성됩니다.</li>
+  <li>저장된 CSV 파일은 Excel 등에서 열어서 추가 분석이나 보고서 작성에 활용할 수 있습니다.</li>
 </ul>
-
-<ul>
- <h4>2) CASE STUDY</h4>
- <ul><li>CASE STUDY 버튼을 누르면 입력된 Case별로 계산이 수행되고, 결과가 Result 리스트에 업데이트됩니다. 이때 전체 체크박스가 선택되어 있으면 모든 Case에 대해 계산이 수행됩니다.(체크박스가 선택되지 않으면 해당 Case에 대해 계산 수행)</li></ul>
-</ul>
-
-<ul>
-<h4>3) CSV 저장 버튼</h4>
-  <ul>
-    <li>CSV 저장 버튼을 누르면 계산된 Result 리스트의 내용을 CSV 파일로 저장할 수 있습니다.</li>
-    <li>저장되는 CSV 파일은 각 Case별로 Object 항목과 계산 결과가 포함된 형태로 구성됩니다.</li>
-    <li>저장된 CSV 파일은 Excel 등에서 열어서 추가 분석이나 보고서 작성에 활용할 수 있습니다.</li>
-  </ul>
-</ul>
-
 
 <h4>[참고사항]</h4>
-  <ul>
-   <li>Input Overrides와 Result 리스트의 행번호를 드래그하면 Object 항목의 순서를 변경할 수 있습니다.</li>
-   <li>오브젝트 항목은 첫번째 탭의 순서를 기준으로 다른 탭에도 동일하게 적용되며, Add Case를 눌렀을 때에도 첫번째 탭을 기준으로 Input Field의 값이 생성됩니다.</li>
-  </ul>
-
+<ul><li>Input Overrides와 Result 리스트의 행번호를 드래그하여 순서를 변경할 수 있습니다.</li></ul>
 </p>
-
-<!-- ===================== 5. H-Curve ===================== -->
-<h2 id="s5">5. H-Curve</h2>
-<p> H-curve는 열교환기 설계 프로그램인 HTRI에 제공하는 열교환기 설계 곡선으로, 열교환기의 성능을 평가하고 최적화하는 데 사용됩니다. Simulation을 한 후에 압력 및 온도변화에 따른
-  유체의 특성 변화를 분석하여 HTRI 11대 물성 변화량을 계산하여 열교환기 설계에 사용할 경우 이 기능을 사용할 수 있습니다. <br>
-  H-Curve의 윈도우에는 Design (설정)과 Performance (결과 내보내기) 탭으로 구성되어 있으며, Design 탭에서는 분석 대상 스트림과 열교환기 태그, 독립변수 및 종속물성을 설정할 수 있으며, Performance 탭에서는 계산된 H-Curve 결과를 확인하고 내보낼 수 있습니다.
-</p>
-<h3 id="s41">5.1 H-Curve 사용설명</h3>
-<p> 
-<h4>[Design (설정)]</h4> 
-<div style="text-align:center; margin: 24px 0 30px;">
-  <img src="img/h-curve_1.jpg" alt="H-Curve"
-       style="width:100%; max-width:950px; border:2px solid #2bab0d; border-radius:6px;
-              box-shadow:0 3px 14px rgba(0,0,0,0.18); display:inline-block;">
-</div>
-<h4>1. Connection (대상 스트림 및 기기 태그 설정)</h4>
-<ul>
-  <li>Variable 1 (Pressure)
-    <ul><li>Target Stream : 분석 대상이 되는 유체 스트림을 선택합니다. 일반적으로 열교환기에 유입되는 스트림을 선택합니다.</li>
-        <li>Exchanger Tag : 분석대상이 되는 열교환기의 고유 태그를 입력합니다. 사용자가 임의로 지정할 수 있습니다.</li>
-        <li>Thermodynamics : Target Stream의 선택을 마치면 해당 열역학 모델과 Fluid의 composition이 자동으로 나타납니다..</li>
-    </ul>
-  </li>
-</ul>
-<h4>2. Independent Variables (독립변수 설정)</h4>
-<ul>
-  <li>Variable 1 (Pressure)
-    <ul>
-      <li>State Pressure(s) [kg/cm2.A] : 분석대상 스트림의 압력을 입력합니다. 쉼표(,)를 입력하여 복수의 압력을 지정할 수 있습니다. 일반적으로 최소 2개의 압력을 지정하며 (열교환기 입구/출구) 그외 더욱 정밀한 분석을 위하여 중간 압력도 추가 지정할 수 있습니다.</li>
-    </ul>
-  </li>
-</ul>
-
-<ul>
-  <li>Variable 2 (temperature)
-    <ul><li>이슬점/기포점 자동 범위 탐색 [V] : 체크하면 이슬점과 기포점 범위를 자동으로 탐색하며, Phase를 Liquid 2개, Vapor 2개의 구간을 포함한 Lower Bound와 Upper Bound 온도를 자동으로 설정합니다.</li>
-        <li>Lower Bound : 고온/입구 온도를 입력합니다. (이슬점/기포점 자동 범위 탐색 체크시 비활성화)</li>
-        <li>Upper Bound : 저온/출구 온도를 입력합니다. (이슬점/기포점 자동 범위 탐색 체크시 비활성화)</li>
-        <li># of Increments (구간수) : 온도변수의 구간수를 입력합니다. 예 15를 입력하면 15개 구간으로 총 16개의 온도값이 생성됩니다.</li>
-    </ul>
-  </li>
-</ul>
-<h4>3. Dependent Properties (HTRI 11대 필수 물성 - 자동선택됨)</h4>
-<ul>
-  <h4>1) HTRI 11대 필수 지원가능 물성</h4>
-  <ul>
-  <li>Phase Surface Tension (Liquid) [V]</li>
-  <li>Liquid / Vapour Mass Density [V]</li>
-  <li>Liquid / Vapour Viscosity [V]</li>
-  <li>Liquid / Vapour Thermal Conductivity [V]</li>
-  <li>Liquid / Vapour Heat Capacity [V]</li>
-  <li>Vap Frac on a Mass Basis  [V]</li>
-  </ul>
-</ul>
-<ul>
-<h4>2) 추가 지원 가능 물성</h4>
-<ul>
-  <li>11대 추가 지원 가능물성은 체크박스를 통해 선택이 가능하며 Default 로는 모두 선택되어 나타납니다.</li>
-</ul>
-</ul>
-
-
-<h4>4. 계산 버튼  </h4>
-<ul><li>Calculate  (H-Curve 계산실행) 버튼을 누르면 위의 설정된 독립변수와 종속물성을 기반으로 H-Curve 계산이 수행되며 계산결과가 Performance (결과 내보내개) 탭에 타나나며 계산과정이 아래의 Status Bar에 나타납니다. 계산이 완료되면 자동으로 결과 값이 Performance 탭에 표시됩니다.</li></ul>
-
-<h4>[Performance (결과 내보내기)]</h4>
-<div style="text-align:center; margin: 24px 0 30px;">
-  <img src="img/h-curve_2.jpg" alt="H-Curve Performance"
-       style="width:100%; max-width:950px; border:2px solid #2bab0d; border-radius:6px;
-              box-shadow:0 3px 14px rgba(0,0,0,0.18); display:inline-block;">
-</div>
-
-<h4>1. 독립변수 (압력) 선택
-<ul>
-   <li>입력 격자 선택 : 콤보박스를 선택하면 Desgn(설정)탭의 Status Pressure(s)에서 입력된 압력을 기준으로 계산결과 값을 표시합니다.</li>
-</ul>
-
-<h4>2. 클립보드로 테이블 복사
-<ul>
-   <li>클립보드로 복사 (Excel Ctrl+V 호환) : 이 버튼을 누르면 Ctrl+C를 누른 것과 동일하게 클립보드로 아래의 테이블이 복사되며, Excel 등에서 Ctrl+V로 붙여넣기 할 수 있습니다.</li>
-</ul>
-
-<h4>3. 계산결과 내보내기 (CSV)</h4>
-<ul>
-   <li>결과 내보내기 : Performance 탭에서 계산된 결과를 확인하고, CSV 파일로 저장할 수 있습니다.</li>
-</ul>
-
-<!-- ===================== 6. Powergen Vendor Data ===================== -->
-<h2 id="s6">6. Powergen Vendor Data</h2>
-<p> Power Gen Vendor Data는 Powergen에서 제공하는 발전기의 특성 데이터로 Powergen Object에 압력자료를 자동으로 복사하여 입력하고, Case Study의 Main Tab에 DB에 저장된 회귀식 또는 특성데이터를 자동으로 입력하여 원활한 Case Study를 할 수 있도록 도와주는 기능입니다.</p>
-<h3 id="s61">6.1 Powergen Vendor Data 사용설명</h3>
-
-<div style="text-align:left; margin: 24px 0 30px;">
-  <img src="img/powergen_data.jpg" alt="H-Curve"
-       style="width:80%; max-width:500px; border:2px solid #2bab0d; border-radius:6px;
-              box-shadow:0 3px 14px rgba(0,0,0,0.18); display:inline-block;">
-</div>
-
-  <h4>1. 오브젝트 및 모델 선택</h4>
-
-  <ul>
-    <li>Object : Flowsheet에 사용된 Powergen Object를 선택합니다.</li>
-    <li>Maker : DB에 저장된 발전기 제조사를 선택합니다.</li>
-    <li>Model : DB에 저장된 발전기 모델을 선택합니다.</li>
-  </ul>
-
-  <h4>2. Power Generator 사양 (정격용량)</h4>
-    <ul>
-      <li>Outdoor Temp (℃) : 발전기의 표준 외부 온도가 입력됩니다. (일반적으로 가스터빈은 15℃), 가스엔진은 25℃ 입니다.</li>
-      <li>Power Gen(kW) : 발전기의 발전 정격 출력이 입력됩니다.</li>
-      <li>Aux Power(kW) : 발전기의 보조 전력 입력이 입력됩니다.</li>
-      <li>Fuel Consumption : 발전기의 연료 소비량이 입력됩니다.</li>
-      <li>EXH. Flow (kg/h) : 발전기의 배기 유량이 입력됩니다.</li>
-      <li>EXH. Press (kg/cm2) : 발전기의 배기 압력이 입력됩니다.</li>
-      <li>EXH. Temp(℃) : 발전기의 배기 온도가 입력됩니다.</li>
-      <li>EXH. Comp (-) : 배기가스의 성분비가 입력됩니다.</li>
-      <li>NOx Emission (ppm) : 발전기의 NOx 배출량이 입력됩니다.</li>
-      <li>O2 Conc.(%) : NOx Emission의 기준 산소량(%)이 입력됩니다.</li>
-      <li>Remarks : Power Generator에 대한 추가적인 비고 사항이 입력됩니다.</li>
-   </ul>
-</ul>
-
-<h4>3. 계산 버튼</h4>
-    <ul><li>Calculation : 발전기의 표준 외부 온도를 기준으로 100%부하일 경우의 Power gen 특성을 계산 입력합니다.</li>
-        <li>Power Gen : 지정된 Powergen 오브젝트의 입력필드에 계산된 정격출력 값을 복사합니다.</li>
-        <li>Case Study : Case Study 창이 열리며, 탭의 맨 우측의 입력필드에 회귀식 또는 정격출력 값이 자동으로 입력됩니다.</li>
-        <li>닫기 : Powergen Vendor Data 창을 닫습니다.</li>
-   </ul>
-
-<h4>4. 정격용량 및 회귀식 적용 기준</h4>
-    <ul><li>Powergen으로 복사된 정격출력값은 DB에 저장된 정격출력 값을 기준으로 입력되며 (현재 윈도우에도 정격출력으로 입력), Case Study에서는 회귀식 또는 정격출력 값이 자동으로 입력됩니다.</li>
-   </ul>
-
-<table>
-  <tr><th>구분</th><th>Powergen</th><th>Case Study</th></tr>
-  <tr><td>Outdoor Temp (℃)</td><td> 정격출력 값</td><td>발전기 표준 온도</td></tr>
-  <tr><td>Power Gen (kW)</td><td>정격출력 값</td><td>Outdoor Temp를 기준으로 한 회귀식 또는 정격출력 값</td></tr>
-  <tr><td>Aux. Power (kW)</td><td>0</td><td>Power Gen 기준 회귀식 또는 정격출력 값</td></tr>
-  <tr><td>Fuel Consum(kg/h)</td><td>정격출력 값</td><td>Power Gen 기준 회귀식 또는 정격출력 값</td></tr>
-  <tr><td>EXH. Flow (kg/h)</td><td>정격출력 값</td><td>Power Gen 기준 회귀식 또는 정격출력 값</td></tr>
-  <tr><td>EXH. Press (kg/cm2)</td><td>정격출력 값</td><td>정격출력 값</td></tr>
-  <tr><td>EXH. Temp (℃)</td><td>정격출력 값</td><td>Power Gen 기준 회귀식 또는 정격출력 값</td></tr>
-  <tr><td>EXH. Comp (-)</td><td>정격출력시 Composition</td><td>정격출력시 Composition</td></tr>
-  <tr><td>NOx Emission (ppm)</td><td>정격출력 값</td><td>정격출력 값</td></tr>
-  <tr><td>O2 Conc.(%)</td><td>NOx Emission 정격출력시 O2 함유율 기준</td><td>NOx Emission 정격출력시 O2 함유율 기준</td></tr>
-</table>
-
-
 
 <!-- ===================== 참고1 ===================== -->
 <h2 id="sref">부록 1. 주요 단위 및 변환</h2>
